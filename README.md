@@ -1,24 +1,3 @@
-# my_media_client
+# Media-Project-Frontend-Vue
 
-## Project setup
-```
-npm install
-```
-
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
-
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+The final project that I made in Code Lab's fullstack web development course (Laravel &amp; Vue). It is the frontend part that was written in Vue.
